@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+.claude/
+.claude/settings.local.json
+*.swp
+.#*
+receipts/.draft-*
+pitch-*.md
